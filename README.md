@@ -49,26 +49,3 @@ Aplicación web estática, autocontenida y preparada como PWA (*Progressive Web 
 ├── .nojekyll        # Desactiva el procesado Jekyll en GitHub Pages
 └── README.md        # Documentación del proyecto
 ```
-
-## Despliegue
-
-### GitHub Pages
-1. Sube el contenido de esta carpeta a la rama `main` de tu repositorio en GitHub.
-2. Ve a **Settings → Pages**.
-3. En **Build and deployment → Branch**, selecciona `main` y la carpeta `/ (root)`, y pulsa **Save**.
-4. En aproximadamente un minuto la aplicación estará disponible en `https://<tu-usuario>.github.io/<tu-repositorio>/`.
-
-### Netlify Drop
-1. Entra en `https://app.netlify.com/drop`.
-2. Arrastra la carpeta del proyecto al área de carga.
-3. Obtendrás una URL HTTPS inmediata compatible con instalación PWA en Android e iOS.
-
-### Uso en red local (sin subir a internet)
-```bash
-python -m http.server 8000
-```
-Abre `http://localhost:8000` en tu PC o `http://<IP-de-tu-PC>:8000` desde el móvil conectado a la misma red Wi-Fi.
-
-## Instalación en el móvil (PWA)
-- **Android (Chrome):** abre la URL desplegada → menú `⋮` → **Añadir a pantalla de inicio / Instalar aplicación**.
-- **iOS (Safari):** abre la URL desplegada → botón **Compartir** → **Añadir a pantalla de inicio**.
