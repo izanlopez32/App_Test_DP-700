@@ -1,0 +1,17 @@
+{
+  "name": "DP-700 Simulador de Examen",
+  "short_name": "DP-700 Test",
+  "description": "Simulador interactivo para la certificacion Microsoft Fabric Data Engineer Associate (DP-700) con 154 preguntas.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0e0718",
+  "theme_color": "#240046",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%23240046'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23c77dff' font-family='Arial,sans-serif' font-weight='900' font-size='176'%3E700%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
